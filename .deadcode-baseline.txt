@@ -53,6 +53,9 @@ internal/components/mcp/inject.go	context7Args
 internal/components/sdd/inject.go	injectClaudeModelAssignments
 internal/components/sdd/inject.go	resolveClaudeModelAlias
 internal/components/sdd/read_assignments.go	ReadCurrentProfiles
+internal/doctor/runtimecertification.go	RuntimeCertificationCheck
+internal/doctor/runtimecertification.go	doctorStatusForRuntimeCertification
+internal/doctor/runtimecertification.go	runtimeCertificationDetail
 internal/installcmd/resolver.go	GitBashPath
 internal/installcmd/resolver.go	validateGoForModuleInstall
 internal/installcmd/testhelper.go	OverrideGetenv
@@ -198,6 +201,15 @@ internal/reviewtransaction/verification_contract.go	verificationSVGIsPassive
 internal/reviewtransaction/verification_convergence.go	ResnapshotVerificationSubject
 internal/reviewtransaction/verification_convergence.go	VerificationSubjectMutationError.Error
 internal/reviewtransaction/verification_convergence.go	VerificationSubjectMutationError.Unwrap
+internal/runtimecertification/certification.go	CommandDigest
+internal/runtimecertification/certification.go	Evaluate
+internal/runtimecertification/certification.go	OpenCodeDebugAgentTuple
+internal/runtimecertification/certification.go	expired
+internal/runtimecertification/certification.go	hasUsableDigest
+internal/runtimecertification/certification.go	isRevoked
+internal/runtimecertification/certification.go	matchesTuple
+internal/runtimecertification/certification.go	validateOracleEvidenceBoundary
+internal/runtimecertification/certification.go	validateOraclePayload
 internal/sddstatus/legacy_binding_read.go	parseLegacyBinding
 internal/sddstatus/review_binding.go	bindingPath
 internal/sddstatus/review_door.go	resetReviewEntryHookCallCountForTest
